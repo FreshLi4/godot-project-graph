@@ -1,4 +1,5 @@
 ---
+uid: "00003"
 title: 注册并安全卸载原生GDScript插件入口
 id: 0.1.0-TOOL-A-000
 type: TOOL
@@ -11,7 +12,7 @@ status: 已完成（仅沿用本任务原始勾选；本轮未重新执行产品
 本文件原任务 ID: '`0.1.0-TOOL-A-000`、`0.1.0-QA-A-000`。'
 原需求标题: 'agent/phase-1-addon: 扫描并浏览 Godot 静态资产关系。'
 原迁移文件: '`issue/issue-0.1.0-TOOL-A-000-TOOL-godot-assets-relations-versioncontrolid.md`（重命名前路径，仅用于历史追溯）。'
-同源任务: '[扫描Godot静态资产依赖并输出版本化图数据](issue_%E6%89%AB%E6%8F%8FGodot%E9%9D%99%E6%80%81%E8%B5%84%E4%BA%A7%E4%BE%9D%E8%B5%96%E5%B9%B6%E8%BE%93%E5%87%BA%E7%89%88%E6%9C%AC%E5%8C%96%E5%9B%BE%E6%95%B0%E6%8D%AE.md)、[浏览搜索并打开资产关系图与导出JSON](issue_%E6%B5%8F%E8%A7%88%E6%90%9C%E7%B4%A2%E5%B9%B6%E6%89%93%E5%BC%80%E8%B5%84%E4%BA%A7%E5%85%B3%E7%B3%BB%E5%9B%BE%E4%B8%8E%E5%AF%BC%E5%87%BAJSON.md)。'
+同源任务: '[扫描Godot静态资产依赖并输出版本化图数据](issue-00013_%E6%89%AB%E6%8F%8FGodot%E9%9D%99%E6%80%81%E8%B5%84%E4%BA%A7%E4%BE%9D%E8%B5%96%E5%B9%B6%E8%BE%93%E5%87%BA%E7%89%88%E6%9C%AC%E5%8C%96%E5%9B%BE%E6%95%B0%E6%8D%AE.md)、[浏览搜索并打开资产关系图与导出JSON](issue-00014_%E6%B5%8F%E8%A7%88%E6%90%9C%E7%B4%A2%E5%B9%B6%E6%89%93%E5%BC%80%E8%B5%84%E4%BA%A7%E5%85%B3%E7%B3%BB%E5%9B%BE%E4%B8%8E%E5%AF%BC%E5%87%BAJSON.md)。'
 updated-time: '2026-10-24T16:22:34+00:00'
 ---
 

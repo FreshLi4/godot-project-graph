@@ -1,6 +1,7 @@
 ---
-title: 通过可选分析器识别C#继承与动态创建
-id: 0.3.0-DATA-A-004
+uid: "00016"
+title: 解析Godot场景与GDScript关系并记录推断可信度
+id: 0.3.0-DATA-A-001
 type: DATA
 status: 待处理（本任务原文未完成项保持未勾选；取消、阻塞和延后标记照录）。
 版本管理: Git。
@@ -8,18 +9,22 @@ status: 待处理（本任务原文未完成项保持未勾选；取消、阻塞
 原稳定 ID: '`0.3.0-DATA-A-000`, `0.3.0-DATA-A-001`, `0.3.0-DATA-A-002`, `0.3.0-DATA-A-003`, `0.3.0-DATA-A-004`, `0.3.0-DATA-A-005`, `0.3.0-DATA-A-006`；不改写或重编号这些既有 ID。'
 来源汇总状态: 待处理（原文未完成项保持未勾选）。
 原迁移记录 ID: '`0.3.0-DATA-A-000`。'
-本文件原任务 ID: '`0.3.0-DATA-A-004`。'
+本文件原任务 ID: '`0.3.0-DATA-A-001`、`0.3.0-DATA-A-002`、`0.3.0-DATA-A-003`、`0.3.0-DATA-A-005`。'
 原需求标题: 'analysis/semantic: 识别场景、脚本与动态推断关系。'
 原迁移文件: '`issue/issue-0.3.0-DATA-A-000-DATA-scenes-relations-versioncontrolid.md`（重命名前路径，仅用于历史追溯）。'
-同源任务: '[解析Godot场景与GDScript关系并记录推断可信度](issue_%E8%A7%A3%E6%9E%90Godot%E5%9C%BA%E6%99%AF%E4%B8%8EGDScript%E5%85%B3%E7%B3%BB%E5%B9%B6%E8%AE%B0%E5%BD%95%E6%8E%A8%E6%96%AD%E5%8F%AF%E4%BF%A1%E5%BA%A6.md)、[为项目图添加人工Feature-System-Concept元数据](issue_%E4%B8%BA%E9%A1%B9%E7%9B%AE%E5%9B%BE%E6%B7%BB%E5%8A%A0%E4%BA%BA%E5%B7%A5Feature-System-Concept%E5%85%83%E6%95%B0%E6%8D%AE.md)。'
-共同约束与完整历史: '[解析Godot场景与GDScript关系并记录推断可信度](issue_%E8%A7%A3%E6%9E%90Godot%E5%9C%BA%E6%99%AF%E4%B8%8EGDScript%E5%85%B3%E7%B3%BB%E5%B9%B6%E8%AE%B0%E5%BD%95%E6%8E%A8%E6%96%AD%E5%8F%AF%E4%BF%A1%E5%BA%A6.md)（共享说明与源 Comments 保留在该主记录）。'
+同源任务: '[通过可选分析器识别C#继承与动态创建](issue-00020_%E9%80%9A%E8%BF%87%E5%8F%AF%E9%80%89%E5%88%86%E6%9E%90%E5%99%A8%E8%AF%86%E5%88%ABC%23%E7%BB%A7%E6%89%BF%E4%B8%8E%E5%8A%A8%E6%80%81%E5%88%9B%E5%BB%BA.md)、[为项目图添加人工Feature-System-Concept元数据](issue-00004_%E4%B8%BA%E9%A1%B9%E7%9B%AE%E5%9B%BE%E6%B7%BB%E5%8A%A0%E4%BA%BA%E5%B7%A5Feature-System-Concept%E5%85%83%E6%95%B0%E6%8D%AE.md)。'
 updated-time: '2026-10-24T16:22:34+00:00'
 ---
 
 # Description
 
 ## 当前需求与范围
-  - [ ] \[0.3.0-DATA-A-004] 以可选 Analyzer 解析 C# class、inheritance 与动态创建
+
+- [ ] \[0.3.0-DATA-A-000] 扩展项目语义图 #epic #P1
+  - [ ] \[0.3.0-DATA-A-001] 解析 SceneNode 与 `contains` 关系
+  - [ ] \[0.3.0-DATA-A-002] 解析场景实例化与继承关系
+  - [ ] \[0.3.0-DATA-A-003] 解析 GDScript class、extends、load 与 instantiate
+  - [ ] \[0.3.0-DATA-A-005] 所有推断关系记录来源与可信度
 
 ## 检查与验收边界
 
@@ -27,11 +32,19 @@ updated-time: '2026-10-24T16:22:34+00:00'
 
 # Comments
 
+## 20261023-174433_Agent
+
+原记录标题：2026-10-23 17:44:33 UTC — Agent（文档迁移）
+
+按原有功能 / 工作目标标题拆分需求，保留原 ID、勾选、依赖、最新补充及来源。没有稳定根 ID或旧 ID 在不同上下文重用时，采用由来源路径和标题确定的迁移 Issue ID，原 ID 仍在正文保留。完整旧内容可从来源版本读取；独有未提交内容的版本化副本见迁移映射。
+
+原记录未提供完整 Agent / 模型详情及原执行会话链接，未补造。
+
 ## 20261024-071626_Agent
 
 原记录标题：2026-10-24 07:16:26 UTC — Agent（纠正迁移命名）
 
-根据用户确认的原语言与下划线命名规则整理本记录；类型与原 ID 保留在 properties，原始勾选、取消／延后标记及验收边界照录。 本源文档按独立目标拆为 3 份，原始 Comments 与共同说明见上方主记录链接。 未核实本任务实际实施提交，省略文件名版本后缀；未执行代码、构建或用户验收，未提交或推送。
+根据用户确认的原语言与下划线命名规则整理本记录；类型与原 ID 保留在 properties，原始勾选、取消／延后标记及验收边界照录。 本源文档按独立目标拆为 3 份，原始 Comments 完整留在本主记录。 未核实本任务实际实施提交，省略文件名版本后缀；未执行代码、构建或用户验收，未提交或推送。
 
 原记录未提供完整 Agent / 模型详情及原执行会话链接，未补造。
 

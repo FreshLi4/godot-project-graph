@@ -26,19 +26,19 @@
     {
       "path": "REQUIREMENTS.md",
       "issues": [
-        "issue/issue_注册并安全卸载原生GDScript插件入口.md",
-        "issue/issue_扫描Godot静态资产依赖并输出版本化图数据.md",
-        "issue/issue_浏览搜索并打开资产关系图与导出JSON.md",
-        "issue/issue_建立插件安装协作与架构Schema说明.md",
-        "issue/issue_在大型项目图筛选分组并浏览局部与反向依赖.md",
-        "issue/issue_提供可替换图布局策略与大图性能基准.md",
-        "issue/issue_解析Godot场景与GDScript关系并记录推断可信度.md",
-        "issue/issue_通过可选分析器识别C#继承与动态创建.md",
-        "issue/issue_为项目图添加人工Feature-System-Concept元数据.md",
-        "issue/issue_导出供Codex与ChatGPT消费的项目图Markdown上下文.md",
-        "issue/issue_评估Web-Viewer与双向编辑器桥接.md",
-        "issue/issue_评估可选运行时采集并隔离隐私数据.md",
-        "issue/issue_打包Godot插件并准备Asset-Library发布材料.md"
+        "issue/issue-00003_注册并安全卸载原生GDScript插件入口.md",
+        "issue/issue-00013_扫描Godot静态资产依赖并输出版本化图数据.md",
+        "issue/issue-00014_浏览搜索并打开资产关系图与导出JSON.md",
+        "issue/issue-00011_建立插件安装协作与架构Schema说明.md",
+        "issue/issue-00008_在大型项目图筛选分组并浏览局部与反向依赖.md",
+        "issue/issue-00006_提供可替换图布局策略与大图性能基准.md",
+        "issue/issue-00016_解析Godot场景与GDScript关系并记录推断可信度.md",
+        "issue/issue-00020_通过可选分析器识别C#继承与动态创建.md",
+        "issue/issue-00004_为项目图添加人工Feature-System-Concept元数据.md",
+        "issue/issue-00010_导出供Codex与ChatGPT消费的项目图Markdown上下文.md",
+        "issue/issue-00017_评估Web-Viewer与双向编辑器桥接.md",
+        "issue/issue-00018_评估可选运行时采集并隔离隐私数据.md",
+        "issue/issue-00012_打包Godot插件并准备Asset-Library发布材料.md"
       ],
       "legacy_ids": [
         "0.1.0-TOOL-A-000",
@@ -104,7 +104,7 @@
     {
       "id": "0.1.0-TOOL-A-000",
       "type": "TOOL",
-      "file": "issue_注册并安全卸载原生GDScript插件入口.md",
+      "file": "issue-00003_注册并安全卸载原生GDScript插件入口.md",
       "title": "agent/phase-1-addon: 扫描并浏览 Godot 静态资产关系",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -131,13 +131,13 @@
       ],
       "state": "已完成（沿用原需求记录；本轮未重新执行产品验收）",
       "files": [
-        "issue_注册并安全卸载原生GDScript插件入口.md",
-        "issue_扫描Godot静态资产依赖并输出版本化图数据.md",
-        "issue_浏览搜索并打开资产关系图与导出JSON.md"
+        "issue-00003_注册并安全卸载原生GDScript插件入口.md",
+        "issue-00013_扫描Godot静态资产依赖并输出版本化图数据.md",
+        "issue-00014_浏览搜索并打开资产关系图与导出JSON.md"
       ],
       "split_tasks": [
         {
-          "file": "issue_注册并安全卸载原生GDScript插件入口.md",
+          "file": "issue-00003_注册并安全卸载原生GDScript插件入口.md",
           "title": "注册并安全卸载原生GDScript插件入口",
           "source_task_ids": [
             "0.1.0-TOOL-A-000",
@@ -146,7 +146,7 @@
           "state": "已完成（仅沿用本任务原始勾选；本轮未重新执行产品验收）。"
         },
         {
-          "file": "issue_扫描Godot静态资产依赖并输出版本化图数据.md",
+          "file": "issue-00013_扫描Godot静态资产依赖并输出版本化图数据.md",
           "title": "扫描Godot静态资产依赖并输出版本化图数据",
           "source_task_ids": [
             "0.1.0-DATA-A-000"
@@ -154,7 +154,7 @@
           "state": "已完成（仅沿用本任务原始勾选；本轮未重新执行产品验收）。"
         },
         {
-          "file": "issue_浏览搜索并打开资产关系图与导出JSON.md",
+          "file": "issue-00014_浏览搜索并打开资产关系图与导出JSON.md",
           "title": "浏览搜索并打开资产关系图与导出JSON",
           "source_task_ids": [
             "0.1.0-FE-A-000"
@@ -166,7 +166,7 @@
     {
       "id": "0.1.0-DOC-A-000",
       "type": "DOC",
-      "file": "issue_建立插件安装协作与架构Schema说明.md",
+      "file": "issue-00011_建立插件安装协作与架构Schema说明.md",
       "title": "建立插件安装协作与架构Schema说明",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -181,7 +181,7 @@
     {
       "id": "0.2.0-FE-A-000",
       "type": "FE",
-      "file": "issue_在大型项目图筛选分组并浏览局部与反向依赖.md",
+      "file": "issue-00008_在大型项目图筛选分组并浏览局部与反向依赖.md",
       "title": "graph/visualization: 提供可扩展的全项目图浏览",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -194,12 +194,12 @@
       ],
       "state": "待处理（原文未完成项保持未勾选）",
       "files": [
-        "issue_在大型项目图筛选分组并浏览局部与反向依赖.md",
-        "issue_提供可替换图布局策略与大图性能基准.md"
+        "issue-00008_在大型项目图筛选分组并浏览局部与反向依赖.md",
+        "issue-00006_提供可替换图布局策略与大图性能基准.md"
       ],
       "split_tasks": [
         {
-          "file": "issue_在大型项目图筛选分组并浏览局部与反向依赖.md",
+          "file": "issue-00008_在大型项目图筛选分组并浏览局部与反向依赖.md",
           "title": "在大型项目图筛选分组并浏览局部与反向依赖",
           "source_task_ids": [
             "0.2.0-FE-A-001",
@@ -210,7 +210,7 @@
           "state": "待处理（本任务原文未完成项保持未勾选；取消、阻塞和延后标记照录）。"
         },
         {
-          "file": "issue_提供可替换图布局策略与大图性能基准.md",
+          "file": "issue-00006_提供可替换图布局策略与大图性能基准.md",
           "title": "提供可替换图布局策略与大图性能基准",
           "source_task_ids": [
             "0.2.0-FE-A-004"
@@ -222,7 +222,7 @@
     {
       "id": "0.3.0-DATA-A-000",
       "type": "DATA",
-      "file": "issue_解析Godot场景与GDScript关系并记录推断可信度.md",
+      "file": "issue-00016_解析Godot场景与GDScript关系并记录推断可信度.md",
       "title": "analysis/semantic: 识别场景、脚本与动态推断关系",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -236,13 +236,13 @@
       ],
       "state": "待处理（原文未完成项保持未勾选）",
       "files": [
-        "issue_解析Godot场景与GDScript关系并记录推断可信度.md",
-        "issue_通过可选分析器识别C#继承与动态创建.md",
-        "issue_为项目图添加人工Feature-System-Concept元数据.md"
+        "issue-00016_解析Godot场景与GDScript关系并记录推断可信度.md",
+        "issue-00020_通过可选分析器识别C#继承与动态创建.md",
+        "issue-00004_为项目图添加人工Feature-System-Concept元数据.md"
       ],
       "split_tasks": [
         {
-          "file": "issue_解析Godot场景与GDScript关系并记录推断可信度.md",
+          "file": "issue-00016_解析Godot场景与GDScript关系并记录推断可信度.md",
           "title": "解析Godot场景与GDScript关系并记录推断可信度",
           "source_task_ids": [
             "0.3.0-DATA-A-001",
@@ -253,7 +253,7 @@
           "state": "待处理（本任务原文未完成项保持未勾选；取消、阻塞和延后标记照录）。"
         },
         {
-          "file": "issue_通过可选分析器识别C#继承与动态创建.md",
+          "file": "issue-00020_通过可选分析器识别C#继承与动态创建.md",
           "title": "通过可选分析器识别C#继承与动态创建",
           "source_task_ids": [
             "0.3.0-DATA-A-004"
@@ -261,7 +261,7 @@
           "state": "待处理（本任务原文未完成项保持未勾选；取消、阻塞和延后标记照录）。"
         },
         {
-          "file": "issue_为项目图添加人工Feature-System-Concept元数据.md",
+          "file": "issue-00004_为项目图添加人工Feature-System-Concept元数据.md",
           "title": "为项目图添加人工Feature-System-Concept元数据",
           "source_task_ids": [
             "0.3.0-DATA-A-006"
@@ -273,7 +273,7 @@
     {
       "id": "0.4.0-API-A-000",
       "type": "API",
-      "file": "issue_导出供Codex与ChatGPT消费的项目图Markdown上下文.md",
+      "file": "issue-00010_导出供Codex与ChatGPT消费的项目图Markdown上下文.md",
       "title": "release/distribution: 输出可复用知识并发布插件",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -288,14 +288,14 @@
       ],
       "state": "待处理（原文未完成项保持未勾选）",
       "files": [
-        "issue_导出供Codex与ChatGPT消费的项目图Markdown上下文.md",
-        "issue_评估Web-Viewer与双向编辑器桥接.md",
-        "issue_评估可选运行时采集并隔离隐私数据.md",
-        "issue_打包Godot插件并准备Asset-Library发布材料.md"
+        "issue-00010_导出供Codex与ChatGPT消费的项目图Markdown上下文.md",
+        "issue-00017_评估Web-Viewer与双向编辑器桥接.md",
+        "issue-00018_评估可选运行时采集并隔离隐私数据.md",
+        "issue-00012_打包Godot插件并准备Asset-Library发布材料.md"
       ],
       "split_tasks": [
         {
-          "file": "issue_导出供Codex与ChatGPT消费的项目图Markdown上下文.md",
+          "file": "issue-00010_导出供Codex与ChatGPT消费的项目图Markdown上下文.md",
           "title": "导出供Codex与ChatGPT消费的项目图Markdown上下文",
           "source_task_ids": [
             "0.4.0-API-A-001"
@@ -303,7 +303,7 @@
           "state": "待处理（本任务原文未完成项保持未勾选；取消、阻塞和延后标记照录）。"
         },
         {
-          "file": "issue_评估Web-Viewer与双向编辑器桥接.md",
+          "file": "issue-00017_评估Web-Viewer与双向编辑器桥接.md",
           "title": "评估Web-Viewer与双向编辑器桥接",
           "source_task_ids": [
             "0.4.0-API-A-002"
@@ -311,7 +311,7 @@
           "state": "待处理（本任务原文未完成项保持未勾选；取消、阻塞和延后标记照录）。"
         },
         {
-          "file": "issue_评估可选运行时采集并隔离隐私数据.md",
+          "file": "issue-00018_评估可选运行时采集并隔离隐私数据.md",
           "title": "评估可选运行时采集并隔离隐私数据",
           "source_task_ids": [
             "0.4.0-API-A-003"
@@ -319,7 +319,7 @@
           "state": "待处理（本任务原文未完成项保持未勾选；取消、阻塞和延后标记照录）。"
         },
         {
-          "file": "issue_打包Godot插件并准备Asset-Library发布材料.md",
+          "file": "issue-00012_打包Godot插件并准备Asset-Library发布材料.md",
           "title": "打包Godot插件并准备Asset-Library发布材料",
           "source_task_ids": [
             "0.4.0-CI-A-000"
@@ -343,7 +343,7 @@
     {
       "time": "2026-10-24 06:30:10 UTC",
       "old_to_current_files": {
-        "issue/issue-DOC-migration-20261023-DOC-migrate-project-workflow-versioncontrolid.md": "issue/issue_迁移项目任务与协作记录.md"
+        "issue/issue-DOC-migration-20261023-DOC-migrate-project-workflow-versioncontrolid.md": "issue/issue-00019_迁移项目任务与协作记录.md"
       },
       "new_format": "issue-specific-task-description[-verified-implementation-version].md",
       "batch": "native-document-records"
@@ -353,27 +353,27 @@
       "batch": "group-f-7",
       "old_to_current_files": {
         "issue/issue-0.1.0-TOOL-A-000-TOOL-godot-assets-relations-versioncontrolid.md": [
-          "issue/issue_注册并安全卸载原生GDScript插件入口.md",
-          "issue/issue_扫描Godot静态资产依赖并输出版本化图数据.md",
-          "issue/issue_浏览搜索并打开资产关系图与导出JSON.md"
+          "issue/issue-00003_注册并安全卸载原生GDScript插件入口.md",
+          "issue/issue-00013_扫描Godot静态资产依赖并输出版本化图数据.md",
+          "issue/issue-00014_浏览搜索并打开资产关系图与导出JSON.md"
         ],
         "issue/issue-0.1.0-DOC-A-000-DOC-project-collaboration-foundation-versioncontrolid.md": [
-          "issue/issue_建立插件安装协作与架构Schema说明.md"
+          "issue/issue-00011_建立插件安装协作与架构Schema说明.md"
         ],
         "issue/issue-0.2.0-FE-A-000-FE-project-versioncontrolid.md": [
-          "issue/issue_在大型项目图筛选分组并浏览局部与反向依赖.md",
-          "issue/issue_提供可替换图布局策略与大图性能基准.md"
+          "issue/issue-00008_在大型项目图筛选分组并浏览局部与反向依赖.md",
+          "issue/issue-00006_提供可替换图布局策略与大图性能基准.md"
         ],
         "issue/issue-0.3.0-DATA-A-000-DATA-scenes-relations-versioncontrolid.md": [
-          "issue/issue_解析Godot场景与GDScript关系并记录推断可信度.md",
-          "issue/issue_通过可选分析器识别C#继承与动态创建.md",
-          "issue/issue_为项目图添加人工Feature-System-Concept元数据.md"
+          "issue/issue-00016_解析Godot场景与GDScript关系并记录推断可信度.md",
+          "issue/issue-00020_通过可选分析器识别C#继承与动态创建.md",
+          "issue/issue-00004_为项目图添加人工Feature-System-Concept元数据.md"
         ],
         "issue/issue-0.4.0-API-A-000-API-knowledge-release-plugin-versioncontrolid.md": [
-          "issue/issue_导出供Codex与ChatGPT消费的项目图Markdown上下文.md",
-          "issue/issue_评估Web-Viewer与双向编辑器桥接.md",
-          "issue/issue_评估可选运行时采集并隔离隐私数据.md",
-          "issue/issue_打包Godot插件并准备Asset-Library发布材料.md"
+          "issue/issue-00010_导出供Codex与ChatGPT消费的项目图Markdown上下文.md",
+          "issue/issue-00017_评估Web-Viewer与双向编辑器桥接.md",
+          "issue/issue-00018_评估可选运行时采集并隔离隐私数据.md",
+          "issue/issue-00012_打包Godot插件并准备Asset-Library发布材料.md"
         ]
       },
       "format": "issue_任务描述[_实际版本编号].md",

@@ -1,4 +1,5 @@
 ---
+uid: "00011"
 title: 建立插件安装协作与架构Schema说明
 id: 0.1.0-DOC-A-000
 type: DOC

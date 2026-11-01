@@ -1,6 +1,7 @@
 ---
-title: 扫描Godot静态资产依赖并输出版本化图数据
-id: 0.1.0-DATA-A-000
+uid: "00014"
+title: 浏览搜索并打开资产关系图与导出JSON
+id: 0.1.0-FE-A-000
 type: TOOL
 status: 已完成（仅沿用本任务原始勾选；本轮未重新执行产品验收）。
 版本管理: Git。
@@ -8,23 +9,23 @@ status: 已完成（仅沿用本任务原始勾选；本轮未重新执行产品
 原稳定 ID: '`0.1.0-TOOL-A-000`, `0.1.0-TOOL-A-001`, `0.1.0-TOOL-A-002`, `0.1.0-TOOL-A-003`, `0.1.0-DATA-A-000`, `0.1.0-DATA-A-001`, `0.1.0-DATA-A-002`, `0.1.0-DATA-A-003`, `0.1.0-DATA-A-004`, `0.1.0-DATA-A-005`, `0.1.0-FE-A-000`, `0.1.0-FE-A-001`, `0.1.0-FE-A-002`, `0.1.0-FE-A-003`, `0.1.0-FE-A-004`, `0.1.0-API-A-001`, `0.1.0-QA-A-000`, `0.1.0-QA-A-001`, `0.1.0-QA-A-002`, `0.1.0-QA-A-003`；不改写或重编号这些既有 ID。'
 来源汇总状态: 已完成（沿用原需求记录；本轮未重新执行产品验收）。
 原迁移记录 ID: '`0.1.0-TOOL-A-000`。'
-本文件原任务 ID: '`0.1.0-DATA-A-000`。'
+本文件原任务 ID: '`0.1.0-FE-A-000`。'
 原需求标题: 'agent/phase-1-addon: 扫描并浏览 Godot 静态资产关系。'
 原迁移文件: '`issue/issue-0.1.0-TOOL-A-000-TOOL-godot-assets-relations-versioncontrolid.md`（重命名前路径，仅用于历史追溯）。'
-同源任务: '[注册并安全卸载原生GDScript插件入口](issue_%E6%B3%A8%E5%86%8C%E5%B9%B6%E5%AE%89%E5%85%A8%E5%8D%B8%E8%BD%BD%E5%8E%9F%E7%94%9FGDScript%E6%8F%92%E4%BB%B6%E5%85%A5%E5%8F%A3.md)、[浏览搜索并打开资产关系图与导出JSON](issue_%E6%B5%8F%E8%A7%88%E6%90%9C%E7%B4%A2%E5%B9%B6%E6%89%93%E5%BC%80%E8%B5%84%E4%BA%A7%E5%85%B3%E7%B3%BB%E5%9B%BE%E4%B8%8E%E5%AF%BC%E5%87%BAJSON.md)。'
-共同约束与完整历史: '[注册并安全卸载原生GDScript插件入口](issue_%E6%B3%A8%E5%86%8C%E5%B9%B6%E5%AE%89%E5%85%A8%E5%8D%B8%E8%BD%BD%E5%8E%9F%E7%94%9FGDScript%E6%8F%92%E4%BB%B6%E5%85%A5%E5%8F%A3.md)（共享说明与源 Comments 保留在该主记录）。'
+同源任务: '[注册并安全卸载原生GDScript插件入口](issue-00003_%E6%B3%A8%E5%86%8C%E5%B9%B6%E5%AE%89%E5%85%A8%E5%8D%B8%E8%BD%BD%E5%8E%9F%E7%94%9FGDScript%E6%8F%92%E4%BB%B6%E5%85%A5%E5%8F%A3.md)、[扫描Godot静态资产依赖并输出版本化图数据](issue-00013_%E6%89%AB%E6%8F%8FGodot%E9%9D%99%E6%80%81%E8%B5%84%E4%BA%A7%E4%BE%9D%E8%B5%96%E5%B9%B6%E8%BE%93%E5%87%BA%E7%89%88%E6%9C%AC%E5%8C%96%E5%9B%BE%E6%95%B0%E6%8D%AE.md)。'
+共同约束与完整历史: '[注册并安全卸载原生GDScript插件入口](issue-00003_%E6%B3%A8%E5%86%8C%E5%B9%B6%E5%AE%89%E5%85%A8%E5%8D%B8%E8%BD%BD%E5%8E%9F%E7%94%9FGDScript%E6%8F%92%E4%BB%B6%E5%85%A5%E5%8F%A3.md)（共享说明与源 Comments 保留在该主记录）。'
 updated-time: '2026-10-24T16:22:34+00:00'
 ---
 
 # Description
 
 ## 当前需求与范围
-- [x] \[0.1.0-DATA-A-000] 建立版本化基础图数据 #epic #P0
-  - [x] \[0.1.0-DATA-A-001] 扫描 `res://` 下受支持的静态资产
-  - [x] \[0.1.0-DATA-A-002] 按 Scene、Script、Resource、Mesh、Texture、Audio、Shader 和 Data 分类
-  - [x] \[0.1.0-DATA-A-003] 通过 Godot 依赖 API 建立精确的 `references` 边
-  - [x] \[0.1.0-DATA-A-004] 为缺失依赖保留 missing 节点
-  - [x] \[0.1.0-DATA-A-005] 定义并校验 JSON Schema v1
+- [x] \[0.1.0-FE-A-000] 提供可用的基础图浏览流程 #epic #P0
+  - [x] \[0.1.0-FE-A-001] 用户可以手动扫描或重新扫描项目
+  - [x] \[0.1.0-FE-A-002] 用户可以在 `GraphEdit` 中查看全部基础节点与引用边
+  - [x] \[0.1.0-FE-A-003] 用户可以按名称、路径或类型搜索
+  - [x] \[0.1.0-FE-A-004] 用户可以双击节点打开对应场景、脚本或资源
+  - [x] \[0.1.0-API-A-001] 用户可以把当前图谱导出为 JSON
 
 ## 检查与验收边界
 
