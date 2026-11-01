@@ -1,4 +1,5 @@
 ---
+uid: "00016"
 title: 解析Godot场景与GDScript关系并记录推断可信度
 id: 0.3.0-DATA-A-001
 type: DATA
@@ -11,7 +12,7 @@ status: 进行中（本任务原文同时包含已完成与未完成项；未由
 本文件原任务 ID: '`0.3.0-DATA-A-001`、`0.3.0-DATA-A-002`、`0.3.0-DATA-A-003`、`0.3.0-DATA-A-005`、`0.3.0-DATA-A-007`。'
 原需求标题: 'analysis/semantic: 识别场景、脚本与动态推断关系。'
 原迁移文件: '`issue/issue-0.3.0-DATA-A-000-DATA-scenes-relations-versioncontrolid.md`（重命名前路径，仅用于历史追溯）。'
-同源任务: '[通过可选分析器识别C#继承与动态创建](issue_%E9%80%9A%E8%BF%87%E5%8F%AF%E9%80%89%E5%88%86%E6%9E%90%E5%99%A8%E8%AF%86%E5%88%ABC%23%E7%BB%A7%E6%89%BF%E4%B8%8E%E5%8A%A8%E6%80%81%E5%88%9B%E5%BB%BA.md)、[为项目图添加人工Feature-System-Concept元数据](issue_%E4%B8%BA%E9%A1%B9%E7%9B%AE%E5%9B%BE%E6%B7%BB%E5%8A%A0%E4%BA%BA%E5%B7%A5Feature-System-Concept%E5%85%83%E6%95%B0%E6%8D%AE.md)。'
+同源任务: '[通过可选分析器识别C#继承与动态创建](issue-00020_%E9%80%9A%E8%BF%87%E5%8F%AF%E9%80%89%E5%88%86%E6%9E%90%E5%99%A8%E8%AF%86%E5%88%ABC%23%E7%BB%A7%E6%89%BF%E4%B8%8E%E5%8A%A8%E6%80%81%E5%88%9B%E5%BB%BA.md)、[为项目图添加人工Feature-System-Concept元数据](issue-00004_%E4%B8%BA%E9%A1%B9%E7%9B%AE%E5%9B%BE%E6%B7%BB%E5%8A%A0%E4%BA%BA%E5%B7%A5Feature-System-Concept%E5%85%83%E6%95%B0%E6%8D%AE.md)。'
 updated-time: '2026-10-24T16:22:34+00:00'
 ---
 

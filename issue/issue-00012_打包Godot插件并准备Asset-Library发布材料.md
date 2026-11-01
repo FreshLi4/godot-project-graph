@@ -1,4 +1,5 @@
 ---
+uid: "00012"
 title: 打包Godot插件并准备Asset-Library发布材料
 id: 0.4.0-CI-A-000
 type: API
@@ -11,8 +12,8 @@ status: 待处理（本任务原文未完成项保持未勾选；取消、阻塞
 本文件原任务 ID: '`0.4.0-CI-A-000`。'
 原需求标题: 'release/distribution: 输出可复用知识并发布插件。'
 原迁移文件: '`issue/issue-0.4.0-API-A-000-API-knowledge-release-plugin-versioncontrolid.md`（重命名前路径，仅用于历史追溯）。'
-同源任务: '[导出供Codex与ChatGPT消费的项目图Markdown上下文](issue_%E5%AF%BC%E5%87%BA%E4%BE%9BCodex%E4%B8%8EChatGPT%E6%B6%88%E8%B4%B9%E7%9A%84%E9%A1%B9%E7%9B%AE%E5%9B%BEMarkdown%E4%B8%8A%E4%B8%8B%E6%96%87.md)、[评估Web-Viewer与双向编辑器桥接](issue_%E8%AF%84%E4%BC%B0Web-Viewer%E4%B8%8E%E5%8F%8C%E5%90%91%E7%BC%96%E8%BE%91%E5%99%A8%E6%A1%A5%E6%8E%A5.md)、[评估可选运行时采集并隔离隐私数据](issue_%E8%AF%84%E4%BC%B0%E5%8F%AF%E9%80%89%E8%BF%90%E8%A1%8C%E6%97%B6%E9%87%87%E9%9B%86%E5%B9%B6%E9%9A%94%E7%A6%BB%E9%9A%90%E7%A7%81%E6%95%B0%E6%8D%AE.md)。'
-共同约束与完整历史: '[导出供Codex与ChatGPT消费的项目图Markdown上下文](issue_%E5%AF%BC%E5%87%BA%E4%BE%9BCodex%E4%B8%8EChatGPT%E6%B6%88%E8%B4%B9%E7%9A%84%E9%A1%B9%E7%9B%AE%E5%9B%BEMarkdown%E4%B8%8A%E4%B8%8B%E6%96%87.md)（共享说明与源 Comments 保留在该主记录）。'
+同源任务: '[导出供Codex与ChatGPT消费的项目图Markdown上下文](issue-00010_%E5%AF%BC%E5%87%BA%E4%BE%9BCodex%E4%B8%8EChatGPT%E6%B6%88%E8%B4%B9%E7%9A%84%E9%A1%B9%E7%9B%AE%E5%9B%BEMarkdown%E4%B8%8A%E4%B8%8B%E6%96%87.md)、[评估Web-Viewer与双向编辑器桥接](issue-00017_%E8%AF%84%E4%BC%B0Web-Viewer%E4%B8%8E%E5%8F%8C%E5%90%91%E7%BC%96%E8%BE%91%E5%99%A8%E6%A1%A5%E6%8E%A5.md)、[评估可选运行时采集并隔离隐私数据](issue-00018_%E8%AF%84%E4%BC%B0%E5%8F%AF%E9%80%89%E8%BF%90%E8%A1%8C%E6%97%B6%E9%87%87%E9%9B%86%E5%B9%B6%E9%9A%94%E7%A6%BB%E9%9A%90%E7%A7%81%E6%95%B0%E6%8D%AE.md)。'
+共同约束与完整历史: '[导出供Codex与ChatGPT消费的项目图Markdown上下文](issue-00010_%E5%AF%BC%E5%87%BA%E4%BE%9BCodex%E4%B8%8EChatGPT%E6%B6%88%E8%B4%B9%E7%9A%84%E9%A1%B9%E7%9B%AE%E5%9B%BEMarkdown%E4%B8%8A%E4%B8%8B%E6%96%87.md)（共享说明与源 Comments 保留在该主记录）。'
 updated-time: '2026-10-24T16:22:34+00:00'
 ---
 

@@ -1,6 +1,7 @@
 ---
-title: 为项目图添加人工Feature-System-Concept元数据
-id: 0.3.0-DATA-A-006
+uid: "00020"
+title: 通过可选分析器识别C#继承与动态创建
+id: 0.3.0-DATA-A-004
 type: DATA
 status: 待处理（本任务原文未完成项保持未勾选；取消、阻塞和延后标记照录）。
 版本管理: Git。
@@ -8,18 +9,18 @@ status: 待处理（本任务原文未完成项保持未勾选；取消、阻塞
 原稳定 ID: '`0.3.0-DATA-A-000`, `0.3.0-DATA-A-001`, `0.3.0-DATA-A-002`, `0.3.0-DATA-A-003`, `0.3.0-DATA-A-004`, `0.3.0-DATA-A-005`, `0.3.0-DATA-A-006`, `0.3.0-DATA-A-007`；不改写或重编号这些既有 ID。'
 来源汇总状态: 进行中（原文同时包含已完成与未完成项）。
 原迁移记录 ID: '`0.3.0-DATA-A-000`。'
-本文件原任务 ID: '`0.3.0-DATA-A-006`。'
+本文件原任务 ID: '`0.3.0-DATA-A-004`。'
 原需求标题: 'analysis/semantic: 识别场景、脚本与动态推断关系。'
 原迁移文件: '`issue/issue-0.3.0-DATA-A-000-DATA-scenes-relations-versioncontrolid.md`（重命名前路径，仅用于历史追溯）。'
-同源任务: '[解析Godot场景与GDScript关系并记录推断可信度](issue_%E8%A7%A3%E6%9E%90Godot%E5%9C%BA%E6%99%AF%E4%B8%8EGDScript%E5%85%B3%E7%B3%BB%E5%B9%B6%E8%AE%B0%E5%BD%95%E6%8E%A8%E6%96%AD%E5%8F%AF%E4%BF%A1%E5%BA%A6.md)、[通过可选分析器识别C#继承与动态创建](issue_%E9%80%9A%E8%BF%87%E5%8F%AF%E9%80%89%E5%88%86%E6%9E%90%E5%99%A8%E8%AF%86%E5%88%ABC%23%E7%BB%A7%E6%89%BF%E4%B8%8E%E5%8A%A8%E6%80%81%E5%88%9B%E5%BB%BA.md)。'
-共同约束与完整历史: '[解析Godot场景与GDScript关系并记录推断可信度](issue_%E8%A7%A3%E6%9E%90Godot%E5%9C%BA%E6%99%AF%E4%B8%8EGDScript%E5%85%B3%E7%B3%BB%E5%B9%B6%E8%AE%B0%E5%BD%95%E6%8E%A8%E6%96%AD%E5%8F%AF%E4%BF%A1%E5%BA%A6.md)（共享说明与源 Comments 保留在该主记录）。'
+同源任务: '[解析Godot场景与GDScript关系并记录推断可信度](issue-00016_%E8%A7%A3%E6%9E%90Godot%E5%9C%BA%E6%99%AF%E4%B8%8EGDScript%E5%85%B3%E7%B3%BB%E5%B9%B6%E8%AE%B0%E5%BD%95%E6%8E%A8%E6%96%AD%E5%8F%AF%E4%BF%A1%E5%BA%A6.md)、[为项目图添加人工Feature-System-Concept元数据](issue-00004_%E4%B8%BA%E9%A1%B9%E7%9B%AE%E5%9B%BE%E6%B7%BB%E5%8A%A0%E4%BA%BA%E5%B7%A5Feature-System-Concept%E5%85%83%E6%95%B0%E6%8D%AE.md)。'
+共同约束与完整历史: '[解析Godot场景与GDScript关系并记录推断可信度](issue-00016_%E8%A7%A3%E6%9E%90Godot%E5%9C%BA%E6%99%AF%E4%B8%8EGDScript%E5%85%B3%E7%B3%BB%E5%B9%B6%E8%AE%B0%E5%BD%95%E6%8E%A8%E6%96%AD%E5%8F%AF%E4%BF%A1%E5%BA%A6.md)（共享说明与源 Comments 保留在该主记录）。'
 updated-time: '2026-10-24T16:22:34+00:00'
 ---
 
 # Description
 
 ## 当前需求与范围
-  - [ ] \[0.3.0-DATA-A-006] 支持人工 Feature、System 与 Concept metadata
+  - [ ] \[0.3.0-DATA-A-004] 以可选 Analyzer 解析 C# class、inheritance 与动态创建
 
 ## 检查与验收边界
 
